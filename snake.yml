@@ -1,0 +1,35 @@
+name: Cobrinha do perfil
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * *"
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Gerar a cobrinha nos temas claro e escuro
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: Publicar as imagens
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: cobrinha
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
