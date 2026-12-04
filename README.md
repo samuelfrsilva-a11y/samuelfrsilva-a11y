@@ -11,6 +11,11 @@ Tenho 17 anos, estou no 2º ano do ensino médio e curso o Técnico em Informát
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=samuelfrsilva-a11y&amp;theme=github_dark" alt="Linguagens mais presentes nos meus repositórios">
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samuelfrsilva-a11y/samuelfrsilva-a11y/cobrinha/snake-dark.svg">
+  <img width="100%" alt="Cobrinha percorrendo meu calendário de contribuições no GitHub" src="https://raw.githubusercontent.com/samuelfrsilva-a11y/samuelfrsilva-a11y/cobrinha/snake.svg">
+</picture>
+
 ## Tecnologias e ferramentas
 
 ![HTML, CSS, JavaScript, PHP, SQLite, Python, Git e GitHub](https://skillicons.dev/icons?i=html,css,js,php,sqlite,py,git,github)
