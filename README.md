@@ -1,44 +1,26 @@
-# 👩🏻‍💻 Samuel Fernando
+# Olá, eu sou o Samuel Fernando 👋
 
-**`Desenvolvedora FullStack`**
+**Desenvolvedor web full stack**
 
-Me chamo Samuel Fernando, tenho 17 anos e sou natural do Santa Catarina. Curso o ensino médio no Joao XXIII. Atualmente, estou cursando técnico em informática para internet pelo Catec. Sou apaixonada por tecnologia e inovações. 
+Tenho 17 anos, estou no 2º ano do ensino médio e curso o Técnico em Informática para Internet pelo CATEC. Gosto de trabalhar nas duas pontas de uma aplicação: escrever a lógica que faz o sistema funcionar e desenhar uma interface que as pessoas consigam usar com facilidade.
 
-### 🤖 Linguagens e Tecnologias
+## Meu GitHub em números
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
+<p>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=samuelfrsilva-a11y&amp;theme=github_dark" alt="Estatísticas do GitHub de Samuel Fernando">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=samuelfrsilva-a11y&amp;theme=github_dark" alt="Linguagens mais presentes nos meus repositórios">
+</p>
 
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+## Tecnologias e ferramentas
 
-<br/>
-<br/>
+![HTML, CSS, JavaScript, PHP, SQLite, Python, Git e GitHub](https://skillicons.dev/icons?i=html,css,js,php,sqlite,py,git,github)
+
+Uso **HTML, CSS e JavaScript** para construir interfaces, **PHP e Python** para programar e **SQL** para consultar dados. Nos projetos, aplico **lógica de programação** e **UX/UI** e uso **Git e GitHub** para acompanhar as mudanças no código.
+
+## Vision Count · Mundo SENAI
+
+No Mundo SENAI, apresentei o **Vision Count**, um sistema que usa a câmera para contar quantas pessoas entram e saem de um ambiente. O projeto combina **Python e visão computacional** com um painel web que permite acompanhar o fluxo de pessoas.
+
+[Ver o código da contagem de pessoas →](https://github.com/samuelfrsilva-a11y/overflow)
+
+[![Meu LinkedIn](https://img.shields.io/badge/Meu_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/samuel-fernando-7234ba3a5)
