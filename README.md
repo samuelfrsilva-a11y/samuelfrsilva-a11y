@@ -1,4 +1,4 @@
-# Olá, eu sou o Samuel Fernando 👋
+# Olá, eu sou o Samuel Fernando!
 
 **Desenvolvedor web full stack**
 
